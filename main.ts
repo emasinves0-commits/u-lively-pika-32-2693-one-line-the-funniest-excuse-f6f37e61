@@ -1,18 +1,17 @@
-// ExcuseForge — tone-matched excuses for running late to work, in one tap.
+// SnoozeAlibi — a late-to-work excuse in 10 seconds, matched to the delay.
 // Writes the store listing to /output/entry.txt (falls back to ./entry.txt
 // when /output is not writable, so local runs work too).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const listing = [
-  "Late again? ExcuseForge writes your excuse before your coffee cools —",
-  "tell it your boss's mood, how late you are, and your commute, and it",
-  "invents a tone-matched one-liner: \"My cat filed a formal complaint about",
-  "my alarm clock, and HR backed her up.\" Pick Boss-Proof, Honest, or",
-  "Unhinged, check the believability score, then one-tap send it to Slack",
-  "or your boss. Commute alerts warn you before you're late; a no-repeat",
-  "history means you never reuse a lie. Download ExcuseForge.",
-].join(" ");
+  "SnoozeAlibi writes your late-to-work excuse in 10 seconds — matched to how late you are, your boss's mood, and your 9:00 standup.",
+  "• 7 minutes late? Traffic. 47? “A swan sat on the train tracks and won the negotiation.”",
+  "• Boss-Proof, Honest, or Unhinged tones",
+  "• 0–100 believability score; below 60, it rewrites itself",
+  "• One-tap send to Slack, Teams, or email; commute alerts; no-repeat history",
+  "Download SnoozeAlibi — be late, but be legendary.",
+].join("\n");
 
 function writeEntry(path: string): boolean {
   try {
